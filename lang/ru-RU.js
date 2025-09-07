@@ -1,30 +1,138 @@
 export default {
+    yes: 'Да',
+    no: 'Нет',
+    you: 'Это вы',
+    add: 'Добавить',
+    added: 'Добавлен',
+    not_added: 'Не добавлен',
+    delete: 'Удалить',
+    choose: "Выбрать",
+    choose_an_option: "Выберите вариант",
+    choose_your_option: "Выберите свой вариант",
+    download: "Скачать",
+    export_to_png: "Экспорт в PNG",
+    export_to_xlsx: "Экспорт в XLSX",
+    export_to_pdf: "Экспорт в PDF",
+    click_to_listen_to_the_audio: "Кликните чтобы прослушать аудио",
     all_rights: 'Все права защищены.',
     choose_your_language: 'Выберите Ваш язык',
+    choose_a_mentor: 'Выберите куратора',
+    choose_a_category: 'Выберите категорию',
     continue: 'Продолжить',
+    merge: "Объединить",
+    split: "Разделить",
+    save: 'Сохранить',
+    saving: 'Сохранение',
     restart: 'Перезагрузить',
+    edit: "Редактировать",
     welcome: 'Добро пожаловать',
+    on_air: 'На связи',
     or: 'Или',
     back: 'Назад',
+    close: 'Закрыть',
+    check: 'Проверить',
+    swap_places: 'Поменять местами',
+    an_error_occurred: 'Произошла ошибка',
+    nothing_was_found_for_your_query: "По вашему запросу ничего не найдено",
+    time_is_up: "Время вышло!",
+    write_here_and_press_add: "Напишите здесь и затем нажмите на кнопку 'Добавить'",
+
+    sort_by_this_column: 'Сортировать по данному столбцу',
+    sort_asc: 'Сортировка по возрастанию',
+    sort_desc: 'Сортировка по убыванию',
+
+    status: "Статус",
+    invite: "Пригласить",
+    search: "Искать",
+    accept: "Принять",
+
+    operator: "Оператор",
+    executor: "Исполнитель",
+    mentor: "Куратор",
+    applicant: "Заявитель",
+    recipient: "Получатель",
+    selected: "Выбрано",
+    not_selected: "Не выбран",
+    not_specified: "Не указан",
+    your_answer: "Ваш ответ",
+    title: "Заголовок",
+    text_center: "Текст по центру",
+    true: "Правда",
+    false: "Ложь",
+    "doesn't_say": "Нет упоминания",
+    right: "Правильно!",
+    wrong: "Неправильно!",
+    right_answer: "Правильный ответ",
+    right_answers: "Правильные ответы",
+    wrong_answer: "Неправильный ответ",
+    wrong_answers: "Неправильные ответы",
+    answer_options: "Варианты ответа",
+    for_re_examination: "Для повторного изучения",
+    get_ready: "Приготовьтесь",
+    number_of_options: "Количество вариантов",
+    number_of_attempts: "Количество попыток на исправление ошибок",
+    random_order: "Выводить в случайном порядке",
+
+    created_at: "Дата создания",
+    created_at_from: "Дата создания (с)",
+    created_at_to: "Дата создания (по)",
+    registered_at: "Дата регистрации",
+    registered_at_from: "Дата регистрации (с)",
+    registered_at_to: "Дата регистрации (по)",
+
+    reset_search_filter: "Сбросить фильтр",
+    show_search_filter: 'Показать фильтр поиска',
+    hide_search_filter: 'Скрыть фильтр поиска',
+
+    subject_type: 'Выберите тип субъекта',
+    legal_entity: 'Юридическое лицо',
+    natural_person: 'Физическое лицо',
+    personal_data: 'Персональные данные',
+    legal_entity_data: 'Данные юридического лица',
+
+    theme: {
+        switch_to_a_light_theme: "Переключиться на светлую тему",
+        switch_to_a_dark_theme: "Переключиться на темную тему"
+    },
 
     errors: {
         server_error: 'Ошибка на стороне сервера',
         canceled_by_user: 'Отменено пользоваетелем',
         failed_to_connect_ncalayer: 'Не удалось подключиться к NCALayer',
         signature_was_not_accept: 'Сервер не принял подпись',
+        page_is_not_available: "Эта страница недоступна для данной роли",
+        show_error: "Показать ошибку",
+        hide_error: "Скрыть ошибку",
+
+        server: {
+            error: 'Невозможно подключиться к серверу. Проверьте соединение с интернетом.',
+            room_error: 'Не удается войти в конференцию. Попробуйте перезагрузить страницу.',
+            peer_error: 'Не удается установить P2P соединение.  Проверьте соединение с интернетом.'
+        },
+        statuses: {
+            status_undefined: "Неизвестная ошибка!",
+            status_400: "Непредвиденная ошибка на сервере!",
+            status_401: "Вы не авторизованы!",
+            status_403: "Доступ к данной странице запрещен!",
+            status_404: "Запрашиваемая страница не найдена!",
+            status_500: "Ошибка на стороне сервера!"
+        }
     },
 
     form: {
         email: 'E-Mail',
         name: 'Имя',
         last_name: 'Фамилия',
+        patronymic: 'Отчество',
+        iin: 'ИИН',
         phone: 'Телефон',
         password: 'Пароль',
         confirm_password: 'Подтвердите пароль',
+        select_a_point: 'Выберите пункт',
         country: 'Страна',
         region: 'Регион',
         city: 'Город',
-        street: 'Улица',
+        street: 'Улица или мкр',
         house: 'Дом',
         flat: 'Квартира'
     },
@@ -32,12 +140,24 @@ export default {
     pages: {
         home: {
             title: 'Главная страница',
-            hello: 'Добро пожаловать'
-        }, 
+            hello: 'Добро пожаловать',
+            to: "На главную страницу",
+        },
         profile: {
             title: 'Мой профиль',
-        }, 
-        login: {
+        },
+        users: {
+            title: 'Пользователи',
+            invite_user_title: "Приглашение нового пользователя",
+            edit_user_title: "Редактирование данных пользователя",
+            user_mode: 'Моя текущая роль',
+            user_info: "Информация о пользователе",
+            user_status: "Статус пользователя",
+            user_role: "Роль пользователя",
+            select_user_roles: "Выберите роль-(и) для нового пользователя",
+            search_filter: "Фильтр поиска пользователей",
+        },
+        auth: {
             title: 'Вход в систему',
             sign_in: 'Войти',
             sign_with_ncalayer: 'Войти через NCALayer',
@@ -50,11 +170,22 @@ export default {
                 title: 'Кликните по одной из этих кнопок для подписания в соответствующем приложении на этом устройстве',
                 item_1: 'Подписать в eGov Mobile как физическое лицо',
                 item_2: 'Подписать в eGov Business как юридическое лицо'
-            } 
+            }
         },
-        dashboard:{
+        dashboard: {
             title: 'Личный кабинет',
             main_wallet: 'Основной кошелёк'
+        },
+
+        documents: {
+            agreement: {
+                create: 'Создать соглашение',
+                new: 'Новое соглашение'
+            },
+
+            party_1: 'Сторона 1',
+            party_2: 'Сторона 2',
+            party_3: 'Сторона 3',
         },
 
         document_settings: {
